@@ -139,7 +139,6 @@ function folhaPagamentoSimplificada() {
     );
 }
 
-
 // 11
 function folhaPagamentoDescontoVariavel() {
     let nome = prompt("Nome do funcionário:");
