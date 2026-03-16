@@ -15,3 +15,14 @@ function somarNumeros() {
     alert("A soma dos números é: " + soma);
 }
 
+//2
+function contagemRegressiva() {
+    let inicio = 10;
+    let mensagem = "";
+    for (let i = inicio; i >= 0; i--) {
+        mensagem += i + "\n";
+    }
+    mensagem += "Lançamento!";
+    alert(mensagem);
+}
+
